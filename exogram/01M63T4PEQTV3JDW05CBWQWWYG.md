@@ -2,9 +2,9 @@
 aliases:
   - Symbiont 0.1.0
 type:
-  - "[Type ComputerProgram](01M617D5N48P6VER6YPKHMNFXA.md)"
+  - "[Type ComputerProgram](01M617D5N48P6VER6YPKHMNFXA)"
 realizationOf:
-  - "[Software Symbiont](20250422172822.md)"
+  - "[Software Symbiont](20250422172822)"
 versionIdentifier: "0.1.0"
 comment: "an ACP v1 client that chats with one agent"
 vetting: unread
